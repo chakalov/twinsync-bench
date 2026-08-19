@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this benchmark harness or its dataset, please cite the paper below."
+title: "DT-Sync Benchmark: twin-state synchronization under partition"
+authors:
+  - family-names: Chakalov
+    given-names: Petar
+  - family-names: Enkov
+    given-names: Svetoslav
+license: MIT
+repository-code: "https://github.com/pchakalov/dt-sync-bench"
+preferred-citation:
+  type: conference-paper
+  title: "Measuring What Gets Lost: An Empirical Comparison of CRDT-Based and Conventional State Synchronization for Digital Twins"
+  authors:
+    - family-names: Chakalov
+      given-names: Petar
+    - family-names: Enkov
+      given-names: Svetoslav
+  conference:
+    name: "International Conference Automatics and Informatics (ICAI)"
+  year: 2026
+  notes: "Under submission. Prior work: doi 10.1109/ICAI67591.2025.11325012."
